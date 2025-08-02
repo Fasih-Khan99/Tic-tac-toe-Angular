@@ -1,0 +1,58 @@
+body {
+  background: radial-gradient(circle at center, #2c005a, #0a022e);
+  min-height: 100vh;
+  min-width: 100vw;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-family: 'Orbitron', sans-serif;
+}
+
+h1 {
+  font-size: 60px;
+  color: #ffffff;
+  text-shadow: 0 0 10px #ff00cc, 0 0 20px #ff00cc;
+  margin-bottom: 10px;
+}
+
+p, h2 {
+  font-size: 24px;
+  text-align: center;
+  color: white;
+}
+
+button {
+  margin: 20px;
+  padding: 10px 20px;
+  font-size: 18px;
+  border-radius: 8px;
+  background: transparent;
+  color: white;
+  border: 2px solid #ff007f;
+  transition: all 0.3s ease;
+
+  &:hover {
+    transform: scale(1.1);
+    background-color: #ff007f;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 0 15px #ff007f;
+  }
+}
+
+main {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.2);
+}
+
+app-square {
+  display: block;
+}
